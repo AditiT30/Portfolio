@@ -17,8 +17,8 @@ function App() {
             <img src={A_icon} alt="logo" className="" />
             <div className="hidden md:flex flex-row md:justify-between md:w-3/4  ">
             <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="">Home</a>
-            <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="">About Me</a>
-            <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="">Projects</a>
+            <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="#about">About Me</a>
+            <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="#projects">Projects</a>
             <a className="text-white font-montserrat font-semibold text-xl md:text-[3xl] lg:text-[4xl]" href="https://medium.com/@mtstar98765" target="_blank" rel="noopener noreferrer" >Blog</a>
             </div>
         </div>
@@ -34,8 +34,8 @@ function App() {
                     Inclined towards Frontend
                 </div>
                 <div className="flex flex-col md:flex-row gap-[20px]">
-                    <button
-                        className="bg-black rounded-[15px] shadow-[4px_4px_4px_#00C6AE] font-montserrat font-bold text-[20px]  text-white py-[12px] px-[30px] ">Hire Me</button>
+                    <a
+                        href="https://sorts.pro/J0yJVV"  target="_blank" rel="noopener noreferrer" className="bg-black rounded-[15px] shadow-[4px_4px_4px_#00C6AE] font-montserrat font-bold text-[20px]  text-white py-[12px] px-[30px] ">Hire Me</a>
                     <a href="/resume.%20(2).pdf" download="my_resume.pdf" target="_blank" rel="noopener noreferrer" className="bg-black text-center rounded-[15px] shadow-[4px_4px_4px_#00C6AE] font-montserrat font-bold text-[20px]   text-white py-[12px] px-[30px] ">Download CV</a>
                 </div>
             </div>
@@ -54,7 +54,7 @@ function App() {
         {/*SECTION-2*/}
         <div className="flex flex-col md:flex-row gap-[48px] items-stretch">
             {/* Card 1: About me */}
-            <div className="bg-black rounded-[20px] flex-1 flex flex-col h-full p-[16px] md:p-[48px] gap-[16px] md:gap-[36px] shadow-[8px_8px_8px_#00C6AE]">
+            <div id="about" className="bg-black rounded-[20px] flex-1 flex flex-col h-full p-[16px] md:p-[48px] gap-[16px] md:gap-[36px] shadow-[8px_8px_8px_#00C6AE]">
                 <div className="font-montserrat font-extrabold text-[24px] md:text-[36px] leading-tight text-white">
                     About me
                 </div>
@@ -74,7 +74,7 @@ function App() {
             </div>
 
             {/* Card 2: Projects */}
-            <div className="bg-black rounded-[20px] flex-1 flex flex-col h-full p-[16px] md:p-[48px] gap-[16px] md:gap-[36px] shadow-[8px_8px_8px_#00C6AE]">
+            <div id="projects" className="bg-black rounded-[20px] flex-1 flex flex-col h-full p-[16px] md:p-[48px] gap-[16px] md:gap-[36px] shadow-[8px_8px_8px_#00C6AE]">
                 <div className="font-montserrat font-extrabold text-[24px] md:text-[36px] leading-tight text-white">
                     Projects
                 </div>
@@ -82,7 +82,6 @@ function App() {
                     To be updated
                 </div>
                 <div className="font-montserrat font-bold text-[16px] md:text-[24px] text-white">
-                    {" "}
                     Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus
                     ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus
                     duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar
